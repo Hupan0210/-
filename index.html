@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>下载中心</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>📁 下载中心</h1>
+            <div class="header-controls">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="search" id="search-input" placeholder="搜索文件...">
+                </div>
+                <button id="refresh-button" class="icon-button" title="强制刷新列表">🔄</button>
+
+                <a href="https://buy.stripe.com/bJe5kx8Sm1KG4CH3hv3ZK00" class="cta-button" target="_blank"
+                    rel="noopener noreferrer">
+                    💳 赞助
+                </a>
+            </div>
+        </header>
+
+        <nav id="breadcrumbs"></nav>
+
+        <main>
+            <div id="file-container" class="file-list">
+            </div>
+
+            <div id="loading">
+                🔄 正在加载文件列表...
+            </div>
+
+            <div id="error" style="display: none;">
+                ❌ 加载失败。请检查 'file_list.json' 是否存在或 'scan.php' 是否可运行。
+            </div>
+
+            <div id="no-results">
+                🤷‍♂️ 未找到匹配的文件。
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 NLBW。
+            <a href="https://090110.xyz/" target="_blank" class="easter-egg-link" aria-label="Secret Link 1">.</a>
+            <a href="https://112583.xyz/" target="_blank" class="easter-egg-link" aria-label="Secret Link 2">.</a>
+        </p>
+    </footer>
+
+    <script src="app.js" defer></script>
+</body>
+
+</html>

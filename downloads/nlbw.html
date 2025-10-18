@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NLBW 助手</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "PingFang SC", sans-serif;
+      background: linear-gradient(135deg, #1b1b1b, #2a2a2a);
+      color: #fff;
+    }
+
+    /* 全局圆角 */
+    * {
+      border-radius: 18px;
+      box-sizing: border-box;
+      transition: all 0.3s ease;
+    }
+
+    /* 顶部导航 */
+    header {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 16px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    nav a {
+      margin: 0 12px;
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+      padding: 6px 12px;
+      border: 1px solid transparent;
+    }
+    nav a:hover {
+      border-color: #00d8ff;
+      box-shadow: 0 0 12px #00d8ff;
+    }
+
+    /* 卡片 */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+      padding: 30px;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      overflow: hidden;
+      padding: 16px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+    }
+    .card:hover {
+      border-color: #ffd86b;
+      box-shadow: 0 0 16px #ffd86b;
+      transform: scale(1.02);
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #ddd;
+    }
+
+    /* 按钮 */
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      margin-top: 10px;
+      font-size: 14px;
+      font-weight: bold;
+      color: #fff;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      cursor: pointer;
+    }
+    .btn:hover {
+      border-color: #4effa1;
+      box-shadow: 0 0 14px #4effa1;
+      background: rgba(78,255,161,0.15);
+    }
+
+    /* 输入框 */
+    input {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid rgba(255,255,255,0.2);
+      background: rgba(255,255,255,0.05);
+      color: #fff;
+      margin: 10px 0;
+    }
+    input:focus {
+      border-color: #00d8ff;
+      box-shadow: 0 0 12px #00d8ff;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>NLBW 助手</h1>
+    <nav>
+      <a href="#">首页</a>
+      <a href="#">上传</a>
+      <a href="#">口令安装</a>
+      <a href="#">教程</a>
+    </nav>
+  </header>
+
+  <main class="gallery">
+    <div class="card">
+      <h2>上传 APK</h2>
+      <p>快速上传安装包，生成口令分享。</p>
+      <input type="file">
+      <button class="btn">上传</button>
+    </div>
+
+    <div class="card">
+      <h2>输入口令</h2>
+      <p>在电视端输入口令即可安装。</p>
+      <input type="text" placeholder="请输入4位口令">
+      <button class="btn">安装</button>
+    </div>
+
+    <div class="card">
+      <h2>安装教程</h2>
+      <p>查看不同设备的详细安装流程。</p>
+      <button class="btn">查看教程</button>
+    </div>
+  </main>
+</body>
+</html>
